@@ -1,0 +1,6 @@
+{
+  "name": "operations-admin",
+  "version": "0.1.0",
+  "description": "Skills for Exactius operations and admin teams — QA, campaign management, and internal tooling.",
+  "author": { "name": "Exactius" }
+}

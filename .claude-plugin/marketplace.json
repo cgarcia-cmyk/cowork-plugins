@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "name": "operations-admin",
+      "source": "./operations-admin",
+      "description": "Skills for Exactius operations and admin teams — QA, campaign management, and internal tooling."
+    }
+  ]
+}
